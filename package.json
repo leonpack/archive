@@ -1,0 +1,11 @@
+{
+  "name": "ta-eis-heauton",
+  "version": "1.0.0",
+  "description": "A Personal Philosophy Archive — living document website",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-content.mjs",
+    "dev": "node scripts/dev.mjs"
+  }
+}
+
